@@ -104,7 +104,7 @@ gcloud run deploy kardec-api \
   --max-instances 3 \
   --concurrency 20 \
   --timeout 120 \
-  --set-env-vars 'LLM_PROVIDER=together,EMBEDDING_PROVIDER=openrouter' \
+  --set-env-vars 'LLM_PROVIDER=openrouter,EMBEDDING_PROVIDER=openrouter,CHAT_MODEL=meta-llama/llama-3.3-70b-instruct,CONDENSER_MODEL=meta-llama/llama-3.3-70b-instruct' \
   --set-secrets 'TOGETHER_API_KEY=together-api-key:latest,OPENROUTER_API_KEY=openrouter-api-key:latest'
 ```
 
@@ -415,7 +415,7 @@ gcloud run jobs create kardec-push \
   --args=-m,src.push.dispatch \
   --max-retries 0 \
   --set-secrets 'VAPID_PRIVATE_KEY=vapid-private-key:latest,TOGETHER_API_KEY=together-api-key:latest,OPENROUTER_API_KEY=openrouter-api-key:latest' \
-  --set-env-vars '^@^VAPID_PUBLIC_KEY=A_CHAVE_PUBLICA@LLM_PROVIDER=together@EMBEDDING_PROVIDER=openrouter@CHAT_MODEL=meta-llama/Llama-3.3-70B-Instruct-Turbo@CONDENSER_MODEL=meta-llama/Llama-3.3-70B-Instruct-Turbo'
+  --set-env-vars '^@^VAPID_PUBLIC_KEY=A_CHAVE_PUBLICA@LLM_PROVIDER=openrouter@EMBEDDING_PROVIDER=openrouter@CHAT_MODEL=meta-llama/llama-3.3-70b-instruct@CONDENSER_MODEL=meta-llama/llama-3.3-70b-instruct'
 
 # Sem esta permissão o Scheduler recebe 403 a cada hora, em silêncio, e
 # nenhum lembrete chega — com todo o resto aparentemente configurado.

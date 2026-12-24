@@ -62,8 +62,12 @@ env:
   # EMBEDDING_PROVIDER the related-items retrieve fails quietly, the warm-up
   # succeeds, and a reflection with no related items is cached for everyone
   # all day. Both must get exactly this set.
+  # The text model is Llama 3.3 70B through OpenRouter since 2026-12-24.
+  # Together retired it from serverless on 2026-10-22 and every call came
+  # back 404. Its replacements there spend max_tokens on hidden reasoning:
+  # GLM-5.3 returned an empty answer on 19 of 19 generated /chat turns.
   # The `^@^` prefix switches the separator from comma to `@` (see below).
-  APP_ENV: '^@^LLM_PROVIDER=together@EMBEDDING_PROVIDER=openrouter@CHAT_MODEL=meta-llama/Llama-3.3-70B-Instruct-Turbo@CONDENSER_MODEL=meta-llama/Llama-3.3-70B-Instruct-Turbo'
+  APP_ENV: '^@^LLM_PROVIDER=openrouter@EMBEDDING_PROVIDER=openrouter@CHAT_MODEL=meta-llama/llama-3.3-70b-instruct@CONDENSER_MODEL=meta-llama/llama-3.3-70b-instruct'
   APP_SECRETS: 'TOGETHER_API_KEY=together-api-key:latest,OPENROUTER_API_KEY=openrouter-api-key:latest'
 
 permissions:
