@@ -13,15 +13,6 @@ Fé inabalável só o é a que pode encarar frente a frente a razão, em todas a
 
 # O EVANGELHO SEGUNDO O ESPIRITISMO 
 
-# EXPLICAÇÃO
-
-
-Como é do domínio público, Kardec, ao imprimir a terceira edição do seu livro - O Evangelho segundo o Espiritismo -, por ordem dos Espíritos reformou completamente as edições anteriores, suprimindo inúmeros trechos, acrescentando outros, alterando a redação de muitos e a numeração de vários parágrafos, tendo, anteriormente, modificado o próprio título da obra.
-
-A 3ª edição francesa ficou, pois, sendo a definitiva e, por isso mesmo, a Federação Espírita Brasileira, obediente às instruções que os Espíritos deram a Kardec, e por este aceitas, fez a presente tradução da referida 3ª edição francesa, sobre a qual Kardec escreveu, em "Revue Spirite" de novembro de 1865, o seguinte:
-
-Esta edição foi completamente refundida. Além de algumas adições, as principais modificações consistem numa classificação mais metódica, mais clara e mais cômoda das matérias, tornando a obra de mais fácil leitura e facilitando igualmente as consultas. A EDITORA (FEB)
-
 
 ---
 
@@ -150,13 +141,7 @@ ______________
 
 Fariseus (do hebreu parush, divisão, separação). ‑ A tradição constituía parte importante da teologia dos judeus. Consistia numa compilação das interpretações sucessivamente dadas ao sentido das Escrituras e tomadas artigos de dogma. Constituía, entre os doutores, assunto de discussões intermináveis, as mais das vezes sobre simples questões de palavras ou de formas, no gênero das disputas teológicas e das sutilezas da escolástica da Idade Média. Daí nasceram diferentes seitas, cada uma das quais pretendia ter o monopólio da verdade, detestando‑se umas às outras, como sói acontecer.
 
-Entre essas seitas, a mais influente era a dos fariseus, que teve por chefe Hillel (2), doutor judeu nascido na Babilônia, fundador de uma escola célebre, onde se ensinava que só se devia depositar fé nas Escrituras. Sua origem remonta a 180 ou 200 anos antes de Jesus‑Cristo. Os fariseus, em diversas épocas, foram perseguidos, especialmente sob Hircano ‑ soberano pontífice e rei dos judeus ‑, Aristóbulo e Alexandre, rei da Síria. Este último, porém, lhes deferiu honras e restituiu os bens, de sorte que eles readquiriram o antigo poderio e o conservaram até à ruína de Jerusalém, no ano 70 da era cristã, época em que se lhes apagou o nome, em conseqüência da dispersão dos judeus.
-
-____________
-
-(2) Não confundir esse Hillel que fundou a seita dos fariseus com o seu homônimo que viveu duzentos anos mais tarde e estabeleceu os princípios religiosos e sociais de um sistema todo de tolerância e amor, sistema hoje conhecido por Hilelismo. - A Editora da FEB, 1947.
-
-____________
+Entre essas seitas, a mais influente era a dos fariseus, que teve por chefe Hillel, doutor judeu nascido na Babilônia, fundador de uma escola célebre, onde se ensinava que só se devia depositar fé nas Escrituras. Sua origem remonta a 180 ou 200 anos antes de Jesus‑Cristo. Os fariseus, em diversas épocas, foram perseguidos, especialmente sob Hircano ‑ soberano pontífice e rei dos judeus ‑, Aristóbulo e Alexandre, rei da Síria. Este último, porém, lhes deferiu honras e restituiu os bens, de sorte que eles readquiriram o antigo poderio e o conservaram até à ruína de Jerusalém, no ano 70 da era cristã, época em que se lhes apagou o nome, em conseqüência da dispersão dos judeus.
 
 Tomavam parte ativa nas controvérsias religiosas. Servis cumpridores das práticas exteriores do culto e das cerimônias; cheios de um zelo ardente de proselitismo, inimigos dos inovadores, afetavam grande severidade de princípios; mas, sob as aparências de meticulosa devoção, ocultavam costumes dissolutos, muito orgulho e, acima de tudo, excessiva ânsia de dominação. Tinham a religião mais como meio de chegarem a seus fins, do que como objeto de fé sincera. Da virtude nada possuíam, além das exterioridade e da ostentação; entretanto, por umas e outras, exerciam grande influência sobre o povo, a cujos olhos passavam por santas criaturas. Daí o serem muito poderosos em Jerusalém. Acreditavam, ou, pelo menos, fingiam acreditar na Providência, na imortalidade da alma, na eternidade das penas e na ressurreição dos mortos. (Cap. IV, nº. 4.) Jesus, que prezava, sobretudo, a simplicidade e as qualidades da alma, que, na lei, preferia o espírito, que vivifica, a letra, que mata, se aplicou, durante toda a sua missão, a lhes desmascarar a hipocrisia, pelo que tinha neles encarniçados inimigos. Essa a razão por que se ligaram aos príncipes dos sacerdotes para amotinar contra ele o povo e eliminá‑lo.
 
@@ -305,23 +290,7 @@ Foi por haver professado esses princípios que Sócrates se viu ridiculizado, de
 
 2. Na lei moisaica, há duas partes distintas: a lei de Deus, promulgada no monte Sinai, e a lei civil ou disciplinar, decretada por Moisés. Uma é invariável; a outra, apropriada aos costumes e ao caráter do povo, se modifica com o tempo. A lei de Deus está formulada nos dez mandamentos seguintes:
 
-I. Eu sou o Senhor, vosso Deus, que vos tirei do Egito, da casa da servidão. Não tereis, diante de mim, outros deuses estrangeiros. Não fareis imagem esculpida, nem figura alguma do que está em cima do céu, nem embaixo na Terra, nem do que quer que esteja nas águas sob a terra. Não os adorareis e não lhes prestareis culto soberano. (1)
-
-____________
-
-(1) Allan Kardec cita a parte mais importante do primeiro mandamento, e deixa de transcrever as seguintes frases: “... porque eu, o Senhor vosso Deus, sou Deus zeloso, que puno a iniquidade dos pais nos filhos, na terceira e na quarta gerações daqueles que me aborrecem, e uso de misericórdia até mil gerações daqueles que me amam e guardam os meus mandamentos." - (ÊXODO, XX, 5 e 6.)
-
-Nas traduções feitas pelas Igrejas católica e protestantes, essa parte do mandamento foi truncada para harmonizá-la com a doutrina da encarnação única da alma. Onde está "na terceira e na quarta gerações", conforme a tradução Brasileira da Bíblia, a Vulgata Latina (in tertiam et quartam generationem), a tradução de Zamenhof (en la tria kaj kvara generacioj), mudaram o texto para "até à terceira e quarta gerações".
-
-Esses textos truncados que aparecem na tradução da Igreja Anglicana, na Católica de Figueiredo, na Protestante de Almeida e outras, tornam monstruosa a justiça divina, pois que filhos, netos, bisnetos, tetranetos inocentes teriam de ser castigados pelo pecado dos pais, avós, bisavós, tetravós. Foi uma infeliz tentativa de acomodação da Lei à vida única. - A Editora da FEB, 1947.
-
-O texto certo que, por mercê de Deus, já está reproduzido pelas edições recentíssimas a que nos referimos - traduções Brasileira e de Zamenhof -, que conferem com S. Jerônimo, mostra que a Lei ensina veladamente a reencarnação e as expiações e provas. Na primeira e na segunda gerações, como contemporâneos de seus filhos e netos, o Espírito culpado ainda não reencarnou, mas, um pouco mais tarde - na terceira e quarta gerações - já ele voltou e recebe as consequências de suas faltas. Assim, o culpado mesmo, e não outrem, paga sua dívida.
-
-Logo, têm-se de excluir a primeira 1ª e 2ª gerações e expressar “na” 3ª e 4ª, como realmente é o original.
-
-Achamos conveniente acrescentar aqui esta nota, para facilitar a compreensão do estudioso que confronte a sua tradução da Bíblia com a citação do Mestre. - A Editora da FEB, 1947.
-
-____________
+I. Eu sou o Senhor, vosso Deus, que vos tirei do Egito, da casa da servidão. Não tereis, diante de mim, outros deuses estrangeiros. Não fareis imagem esculpida, nem figura alguma do que está em cima do céu, nem embaixo na Terra, nem do que quer que esteja nas águas sob a terra. Não os adorareis e não lhes prestareis culto soberano.
 
 II. Não pronunciareis em vão o nome do Senhor, vosso Deus.
 III. Lembrai-vos de santificar o dia do sábado.
@@ -564,7 +533,7 @@ Respondeu-lhe Nicodemos: "Como pode isso fazer-se?" - Jesus lhe observou: "Pois 
 
 ______________
 
-(1) A tradução de Osterwald está conforme o texto primitivo. Diz: “Não renasce da água e do Espírito”; a de Sacy diz: do Santo Espírito; a de Lamennais: do Espírito Santo. À nota de Allan Kardec, podemos hoje acrescentar que as modernas traduções já restituíram o texto primitivo, pois que só imprimem “Espírito” e não Espírito Santo. Examinamos a tradução brasileira, a inglesa, a em esperanto, a de Ferreira de Almeida, e todas elas está somente “Espírito”. Além dessas modernas, encontramos a confirmação numa latina de Theodoro de Beza, de 1642, que diz: “...genitus ex aqua et Spiritu...” “...et quod genitum est ex Spiritu, spiritus est.” É fora de dúvida que a palavra “Santo” foi interpolada, como diz Kardec. - A Editora da FEB, 1947.
+(1) A tradução de Osterwald está conforme o texto primitivo. Diz: “Não renasce da água e do Espírito”; a de Sacy diz: do Santo Espírito; a de Lamennais: do Espírito Santo.
 
 ______________
 
@@ -1122,13 +1091,7 @@ Não basta se tenham as aparências da pureza; acima de tudo, é preciso ter a d
 
 11. Se algum escandalizar a um destes pequenos que crêem em mim, melhor fora que lhe atassem ao pescoço uma dessas mós que um asno faz girar e que o lançassem no fundo do mar.
 
-Ai do mundo por causa dos escândalos (1); pois é necessário que venham escândalos; mas, ai do homem por quem o escândalo venha. Tende muito cuidado em não desprezar um destes pequenos. Declaro-vos que seus anjos no céu vêem incessantemente a face de meu Pai que está nos céus, porquanto o Filho do Homem veio salvar o que estava perdido.
-
-____________
-
-(1) Nas traduções mais recentes e mais fiéis da Bíblia, a palavra escândalo está expressa por tropeço (na tradução em Esperanto falilo), querendo significar que Jesus se referia a tudo o que leva o homem à queda: o mau exemplo, princípios falsos, abuso do poder, etc. - A Editora.
-
-____________
+Ai do mundo por causa dos escândalos; pois é necessário que venham escândalos; mas, ai do homem por quem o escândalo venha. Tende muito cuidado em não desprezar um destes pequenos. Declaro-vos que seus anjos no céu vêem incessantemente a face de meu Pai que está nos céus, porquanto o Filho do Homem veio salvar o que estava perdido.
 
 Se a vossa mão ou o vosso pé vos é objeto de escândalo, cortai-os e lançai-os longe de vós; melhor será para vós que entreis na vida tendo um só pé ou uma só mão, do que terdes dois e serdes lançados no fogo eterno. - Se o vosso olho vos é objeto de escândalo, arrancai-o e lançai-o longe de vós; melhor para vós será que entreis na vida tendo um só olho, do que terdes dois e serdes precipitados no fogo do inferno. (S. MATEUS, cap. XVIII, vv. 6 a 11; V, vv. 29 e 30.)
 
@@ -2142,13 +2105,7 @@ Não imagineis, portanto, que, para viverdes em comunicação constante conosco,
 
 # Cuidar do corpo e do espírito
 
-11. Consistirá na maceração do corpo a perfeição moral? Para resolver essa questão, apoiar‑me‑ei em princípios elementares e começarei por demonstrar a necessidade de cuidar‑se do corpo que, segundo as alternativas de saúde e de enfermidade, influi de maneira muito importante sobre a alma, que cumpre se considere cativa da carne. Para que essa prisioneira viva, se expanda e chegue mesmo a conceber as ilusões da liberdade, tem o corpo de estar são, disposto, forte. Façamos uma comparação: Eis se acham ambos em perfeito estado; que devem fazer para manter o equilíbrio entre as suas aptidões e as suas necessidades tão diferentes? Inevitável parece a luta entre os dois e difícil achar‑se o segredo de como chegarem a equilíbrio. (1)
-
-_______________
-
-(1) O último período desse parágrafo - "inevitável parece a luta entre os dois e difícil achar-se o segredo de como chegarem a equilíbrio" não aparece nas novas edições francesas desde a 3ª, mas se acha na 1ª edição e, por isso, a repomos no texto, corrigindo um evidente erro de impressão. - A Editora.
-
-_______________
+11. Consistirá na maceração do corpo a perfeição moral? Para resolver essa questão, apoiar‑me‑ei em princípios elementares e começarei por demonstrar a necessidade de cuidar‑se do corpo que, segundo as alternativas de saúde e de enfermidade, influi de maneira muito importante sobre a alma, que cumpre se considere cativa da carne. Para que essa prisioneira viva, se expanda e chegue mesmo a conceber as ilusões da liberdade, tem o corpo de estar são, disposto, forte. Façamos uma comparação: Eis se acham ambos em perfeito estado; que devem fazer para manter o equilíbrio entre as suas aptidões e as suas necessidades tão diferentes? Inevitável parece a luta entre os dois e difícil achar‑se o segredo de como chegarem a equilíbrio.
 
 Dois sistemas se defrontam: o dos ascetas, que tem por base o aniquilamento do corpo, e o dos materialistas, que se baseia no rebaixamento da alma. Duas violências quase tão insensatas uma quanto a outra. Ao lado desses dois grandes partidos, formiga a numerosa tribo dos indiferentes que, sem convicção e sem paixão, são mornos no amar e econômicos no gozar. Onde, então, a sabedoria? Onde, então, a ciência de viver? Em parte alguma; e o grande problema ficaria sem solução, se o Espiritismo não viesse em auxílio dos pesquisadores, demonstrando‑lhes as relações que existem entre o corpo e a alma e dizendo‑lhes que, por se acharem em dependência mútua, importa cuidar de ambos. Amai, pois, a vossa alma, porém, cuidai igualmente do vosso corpo, instrumento daquela. Desatender as necessidades que a própria Natureza indica, é desatender a lei de Deus. Não castigueis o corpo pelas faltas que o vosso livre‑arbítrio o induziu a cometer e pelas quais é ele tão responsável quanto o cavalo mal dirigido, pelos acidentes que causa.
 
@@ -2298,14 +2255,7 @@ A fé sincera e verdadeira é sempre calma; faculta a paciência que sabe espera
 
 Em certas pessoas, a fé parece de algum modo inata; uma centelha basta para desenvolvê‑la. Essa facilidade de assimilar as verdades espirituais é sinal evidente de anterior progresso. Em outras pessoas, ao contrário, elas dificilmente penetram, sinal não menos evidente de naturezas retardatárias. As primeiras já creram e compreenderam; trazem, ao renascerem, a intuição do que souberam: estão com a educação feita; as segundas tudo têm de aprender: estão com a educação por fazer. Ela, entretanto, se fará e, se não ficar concluída nesta existência, ficará em outra.
 
-A resistência do incrédulo, devemos convir, muitas vezes provém menos dele do que da maneira por que lhe apresentam as coisas. A fé necessita de uma base, base que é a inteligência perfeita daquilo em que se deve crer. E, para crer, não basta ver; é preciso, sobretudo, compreender. A fé cega já não é deste século (1), tanto assim que precisamente o dogma da fé cega é que produz hoje o maior número dos incrédulos, porque ela pretende impor‑se, exigindo a abdicação de uma das mais preciosas prerrogativas do homem: o raciocínio e o livre‑arbítrio. É principalmente contra essa fé que se levanta o incrédulo, e dela é que se pode, com verdade, dizer que não se prescreve. Não admitindo provas, ela deixa no espírito alguma coisa de vago, que dá nascimento à dúvida. A fé raciocinada, por se apoiar nos fatos e na lógica, nenhuma obscuridade deixa. A criatura então crê, porque tem certeza, e ninguém tem certeza senão porque compreendeu. Eis por que não se dobra. Fé inabalável só o é a que pode encarar de frente a razão, em todas as épocas da Humanidade. A esse resultado conduz o Espiritismo, pelo que triunfa da incredulidade, sempre que não encontra oposição sistemática e interessada.
-
-_________
-
-(1) Kardec escreveu essa palavras no século XIX. Hoje, o espírito humano tornou-se ainda mais exigente: a fé cega está abandonada; reina descrença nas Igrejas que a impunham. As massas humanas vivem sem ideal, sem esperança em outra vida e tentam transformar o mundo pela violência. As lutas econômicas engendraram as mais exóticas doutrinas de ação e reação. Duas guerras mundiais assolaram o planeta, numa ânsia furiosa de predomínio econômico. Toda a esperança da Humanidade hoje se apóia no Espiritismo, na restauração do Cristianismo, baseada em fatos que demonstram os princípios básicos da Doutrina cristã: eternidade da vida, responsabilidade ilimitada de pensamentos, palavras e atos. Sem a Terceira Revelação o mundo estaria irremediavelmente perdido pelo choque das mais desencontradas ideologias materialistas e violentistas. - A Editora da FEB, em 1948.
-
-
-_________
+A resistência do incrédulo, devemos convir, muitas vezes provém menos dele do que da maneira por que lhe apresentam as coisas. A fé necessita de uma base, base que é a inteligência perfeita daquilo em que se deve crer. E, para crer, não basta ver; é preciso, sobretudo, compreender. A fé cega já não é deste século, tanto assim que precisamente o dogma da fé cega é que produz hoje o maior número dos incrédulos, porque ela pretende impor‑se, exigindo a abdicação de uma das mais preciosas prerrogativas do homem: o raciocínio e o livre‑arbítrio. É principalmente contra essa fé que se levanta o incrédulo, e dela é que se pode, com verdade, dizer que não se prescreve. Não admitindo provas, ela deixa no espírito alguma coisa de vago, que dá nascimento à dúvida. A fé raciocinada, por se apoiar nos fatos e na lógica, nenhuma obscuridade deixa. A criatura então crê, porque tem certeza, e ninguém tem certeza senão porque compreendeu. Eis por que não se dobra. Fé inabalável só o é a que pode encarar de frente a razão, em todas as épocas da Humanidade. A esse resultado conduz o Espiritismo, pelo que triunfa da incredulidade, sempre que não encontra oposição sistemática e interessada.
 
 
 # Parábola da figueira que secou
@@ -2404,13 +2354,7 @@ Ide e agradecei a Deus a gloriosa tarefa que Ele vos confiou; mas, atenção! en
 
 Pergunta. - Se, entre os chamados para o Espiritismo, muitos se transviaram, quais os sinais pelos quais reconheceremos os que se acham no bom caminho?
 
-Resposta. - Reconhecê‑los‑eis pelos princípios da verdadeira caridade que eles ensinarão e praticarão. Reconhecê‑los‑eis pelo número de aflitos a que levem consolo; reconhecê‑los‑eis pelo seu amor ao próximo, pela sua abnegação, pelo seu desinteresse pessoal; reconhecê‑los‑eis, finalmente, pelo triunfo de seus princípios, porque Deus quer o triunfo de Sua lei; os que seguem Sua lei, esses são os escolhidos e Ele lhes dará a vitória; mas Ele destruirá aqueles que falseiam o espírito dessa lei e fazem dela degrau para contentar sua vaidade e sua ambição. ‑ Erasto, anjo da guarda do médium. (Paris, 1863.) (1)
-
-__________
-
-(1) Na terceira edição francesa esta mensagem saiu incompleta e sem assinatura. Completamo-la em confronto com a 1ª edição do original. - A Editora da FEB, em 1948.
-
-__________
+Resposta. - Reconhecê‑los‑eis pelos princípios da verdadeira caridade que eles ensinarão e praticarão. Reconhecê‑los‑eis pelo número de aflitos a que levem consolo; reconhecê‑los‑eis pelo seu amor ao próximo, pela sua abnegação, pelo seu desinteresse pessoal; reconhecê‑los‑eis, finalmente, pelo triunfo de seus princípios, porque Deus quer o triunfo de Sua lei; os que seguem Sua lei, esses são os escolhidos e Ele lhes dará a vitória; mas Ele destruirá aqueles que falseiam o espírito dessa lei e fazem dela degrau para contentar sua vaidade e sua ambição. ‑ Erasto, anjo da guarda do médium. (Paris, 1863.)
 
 
 # Os obreiros de Senhor
@@ -2657,13 +2601,7 @@ Também ele, portanto, tem de combater; mas, o tempo das lutas e das perseguiç�
 
 2. Ninguém há que, depois de ter acendido uma candeia, a cubra com um vaso, ou a ponha debaixo da cama; põe-na sobre o candeeiro, a fim de que os que entrem vejam a luz; - pois nada há secreto que não haja de ser descoberto, nem nada oculto que não haja de ser conhecido e de aparecer publicamente. (S. LUCAS, cap. VIII, vv. 16 e 17.)
 
-3. Aproximando-se, disseram-lhe os discípulos: Por que lhes falas por parábolas? - Respondendo-lhes, disse ele: É porque, a vós outros, foi dado conhecer os mistérios do reino dos céus; mas, a eles, isso não lhes foi dado (1). Porque, àquele que já tem, mais se lhe dará e ele ficará na abundância; àquele, entretanto, que não tem, mesmo o que tem se lhe tirará. - Falo-lhes por parábolas, porque, vendo, não vêem e, ouvindo, não escutam e não compreendem. - E neles se cumprirá a profecia de Isaías, que diz: Ouvireis com os vossos ouvidos e não escutareis; olhareis com os vossos olhos e não vereis. Porque, o coração deste povo se tornou pesado, e seus ouvidos se tornaram surdos e fecharam os olhos para que seus olhos não vejam e seus ouvidos não ouçam, para que seu coração não compreenda e para que, tendo-se convertido, eu não os cure. (S. MATEUS, cap. XIII, vv. 10 a 15.)
-
-________
-
-(1) No original francês falta o versículo 12 que aqui repomos. - A Editora da FEB, em 1948.
-
-________
+3. Aproximando-se, disseram-lhe os discípulos: Por que lhes falas por parábolas? - Respondendo-lhes, disse ele: É porque, a vós outros, foi dado conhecer os mistérios do reino dos céus; mas, a eles, isso não lhes foi dado. Porque, àquele que já tem, mais se lhe dará e ele ficará na abundância; àquele, entretanto, que não tem, mesmo o que tem se lhe tirará. - Falo-lhes por parábolas, porque, vendo, não vêem e, ouvindo, não escutam e não compreendem. - E neles se cumprirá a profecia de Isaías, que diz: Ouvireis com os vossos ouvidos e não escutareis; olhareis com os vossos olhos e não vereis. Porque, o coração deste povo se tornou pesado, e seus ouvidos se tornaram surdos e fecharam os olhos para que seus olhos não vejam e seus ouvidos não ouçam, para que seu coração não compreenda e para que, tendo-se convertido, eu não os cure. (S. MATEUS, cap. XIII, vv. 10 a 15.)
 
 
 4. É de causar admiração diga Jesus que a luz não deve ser colocada debaixo do alqueire, quando ele próprio constantemente oculta o sentido de suas palavras sob o véu da alegoria, que nem todos podem compreender. Ele se explica, dizendo a seus apóstolos: "Falo‑lhes por parábolas, porque não estão em condições de compreender certas coisas. Eles vêem, olham, ouvem, mas não entendem. Fora, pois, inútil tudo dizer‑lhes, por enquanto. Digo‑o, porém, a vós, porque dado vos foi compreender estes mistérios." Procedia, portanto, com o povo, como se faz com crianças cujas idéias ainda se não desenvolveram. Desse modo, indica o verdadeiro sentido da sentença: "Não se deve pôr a candeia debaixo do alqueire, mas sobre o candeeiro, a fim de que todos os que entrem a possam ver." Tal sentença não significa que se deva revelar inconsideradamente todas as coisas. Todo ensinamento deve ser proporcionado à inteligência daquele a quem se queira instruir, porquanto há pessoas a quem uma luz por demais viva deslumbraria, sem as esclarecer.
@@ -3107,19 +3045,7 @@ Também desejamos que as suas instruções aproveitem aos Espíritos sofredores,
 
 # Para os médiuns
 
-8. Nos últimos tempos, diz o Senhor, difundirei do meu Espírito sobre toda carne; vossos filhos e filhas profetizarão; vossos jovens terão visões e vossos velhos, sonhos. Nesses dias, difundirei do meu Espírito sobre os meus servidores e servidoras, e eles profetizarão. (Atos, cap. II, vv. 17 e 18.) (1)
-
-__________
-
-(1) Confrontando o v. 18 de Atos, cap. II com o correspondente de Joel, II, 29, notamos que, na transcrição da profecia para o Novo Testamento, há uma diferença: Pela profecia, trata-se de servos e servas (escravos e escravas) dos homens e não de Deus, como se acha na transcrição. Eis o texto dos versículos, nas duas traduções mais modernas e fiéis: a Brasileira e a do Esperanto, as quais estão de acordo também com a Inglesa:
-
-Joel, II, 29: “Também sobre os servos e sobre as servas naqueles dias derramarei o meu Espírito” - Atos, II, 18: “E, sobre os meus servos e sobre as minhas servas derramarei do meu Espírito naqueles dias, e profetizarão.”
-
-Na tradução em Esperanto ainda está mais claro que se trata até dos escravos e escravas dos homens, e não de servos de Deus. Ei-la: “Joel, II, 29: Ec sur la sklavojn kaj sur la sklavinoju Mi en tiu tempo el versos Mian Spiriton!” - Atos, II, 18: “Kaj eê sur Miajn sklavojn kaj Miajn sklavinojn en tiu tempo Mi elversos Mian spiriton, kaj ili profetos.”
-
-Até os escravos e escravas (dos homens) receberão o Espírito, não somente os servos e servas de Deus (sacerdotes e sacerdotisas). A profecia em sua forma original está-se cumprindo em nossos dias porque a mediunidade brota em todas as classes, até nas pessoas mais humildes e obscuras, e não somente, como faz supor o texto de Atos, entre os sacerdotes (servos de Deus). - Nota da Editora da FEB, em 1947.7
-
-__________
+8. Nos últimos tempos, diz o Senhor, difundirei do meu Espírito sobre toda carne; vossos filhos e filhas profetizarão; vossos jovens terão visões e vossos velhos, sonhos. Nesses dias, difundirei do meu Espírito sobre os meus servidores e servidoras, e eles profetizarão. (Atos, cap. II, vv. 17 e 18.)
 
 9. PREFÁCIO. Quis o Senhor que a luz se fizesse para todos os homens e que em toda a parte penetrasse a voz dos Espíritos, a fim de que cada um pudesse obter a prova da imortalidade. Com esse objetivo é que os Espíritos se manifestam hoje em todos os pontos da Terra e a mediunidade se revela em pessoas de todas as idades e de todas as condições, nos homens como nas mulheres, nas crianças como nos velhos. É um dos sinais de que chegaram os tempos preditos.
 
@@ -3358,13 +3284,7 @@ Desejo, para experimentar a sinceridade do que digo, que ocasião se me apresent
 
 51. PREFÁCIO. De todas as liberdades, a mais inviolável é a de pensar, que abrange a de a de consciência. Lançar alguém anátema sobre os que não pensam como ele é reclamar para si essa liberdade e negá‑la aos outros, é violar o primeiro mandamento de Jesus: a caridade e o amor do próximo. Perseguir os outros, por motivos de suas crenças, é atentar contra o mais sagrado direito que tem todo homem o de crer no que lhe convém e de adorar a Deus como o entenda. Constrangê‑los a atos exteriores Semelhantes aos nossos é mostrarmos que damos mais valor à forma do que ao fundo, mais às aparências, do que à convicção. Nunca a abjuração forçada deu a quem quer que fosse a fé; apenas pode fazer hipócritas. E um abuso da força material, que não prova a verdade. A verdade é senhora de si: convence e não persegue, porque não precisa perseguir.
 
-O Espiritismo é uma opinião, uma crença; fosse (1) até uma religião, por que se não teria a liberdade de se dizer espírita, como se tem a de se dizer católico, protestante, ou judeu, adepto de tal ou qual doutrina filosófica, de tal ou qual sistema econômico? Essa crença é falsa, ou é verdadeira, se é falsa, cairá por si mesma, visto que o erro não pode prevalecer contra a verdade, quando se faz luz nas inteligências. Se é verdadeira, não haverá perseguição que a torne falsa.
-
-_______________
-
-(1) Ver "Reformador" de 1946, pág. 253; "Revue Spirite", de dezembro de 1868; "Allan Kardec", de Zêus Wantuil e Francisco Thiesen, vol. III, pág. 100. Nota da Editora da FEB.
-
-_______________
+O Espiritismo é uma opinião, uma crença; fosse até uma religião, por que se não teria a liberdade de se dizer espírita, como se tem a de se dizer católico, protestante, ou judeu, adepto de tal ou qual doutrina filosófica, de tal ou qual sistema econômico? Essa crença é falsa, ou é verdadeira, se é falsa, cairá por si mesma, visto que o erro não pode prevalecer contra a verdade, quando se faz luz nas inteligências. Se é verdadeira, não haverá perseguição que a torne falsa.
 
 
 A perseguição é o batismo de toda idéia nova, grande e justa e cresce com a magnitude e a importância da idéia. O furor e o desabrimento dos seus inimigos são proporcionais ao temor que ela lhes inspira. Tal a razão por que o Cristianismo foi perseguido outrora e por que o Espiritismo o é hoje, com a diferença, todavia, de que aquele o foi pelos pagãos, enquanto o segundo o é por cristãos. Passou o tempo das perseguições sangrentas. é exato; contudo, se já não matam o corpo, torturam a alma, atacam‑na até nos seus mais íntimos sentimentos, nas suas mais caras afeições. Lança‑se a desunião nas famílias, excita‑se a mãe contra a filha, a mulher contra o marido; investe‑se mesmo contra o corpo, agravando‑se‑lhe as necessidades materiais, tirando‑se‑lhe o ganha‑pão, para reduzir pela fome o crente. (Cap. XXIII, nº 9 e seguintes.)

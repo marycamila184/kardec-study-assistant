@@ -177,13 +177,7 @@ Essa uma das causas da rápida propagação da doutrina. Se ela tivesse surgido 
 
 47. Esta circunstância, inaudita na história das doutrinas, lhe dá força excepcional e irresistível poder de ação; de fato, se a perseguirem num ponto, em determinado pais, será materialmente impossível que a persigam em toda parte e em todos os países. Em contraposição a um lugar onde lhe embaracem a marcha, haverá mil outros em que florescerá. Ainda mais: se a ferirem num indivíduo, não poderão feri-la nos Espíritos, que são a fonte donde ela promana. Ora, como os Espíritos estão em toda parte e existirão sempre, se, por um acaso impossível, conseguissem sufocá-la em todo o globo, ela reapareceria pouco tempo depois, porque repousa sobre um fato que está na Natureza e não se podem suprimir as leis da Natureza. Eis aí o de que se devem persuadir aqueles que sonham com o aniquilamento do Espiritismo. (Revue Spirite, fev. 1865, pág. 38: «Perpetuidade do Espiritismo».)
 
-48. Entretanto, disseminados os centros, poderiam ainda permanecer por muito tempo isolados uns dos outros, confinados como estão alguns em países longínquos. Faltava entre eles uma ligação, que os pusesse em comunhão de idéias com seus irmãos em crença, informando-os do que se fazia algures. Esse traço de união, que na antigüidade teria faltado ao Espiritismo, hoje existe nas publicações que vão a toda parte, condensando, sob uma forma única, concisa e metódica, o ensino dado universalmente sob formas múltiplas e nas diversas línguas. (1)
-
-__________
-
-(1) Nota da Editora: Assim compreendendo, a Federação Espírita Brasileira passou a publicar obras espíritas na língua internacional - o Esperanto.
-
-__________
+48. Entretanto, disseminados os centros, poderiam ainda permanecer por muito tempo isolados uns dos outros, confinados como estão alguns em países longínquos. Faltava entre eles uma ligação, que os pusesse em comunhão de idéias com seus irmãos em crença, informando-os do que se fazia algures. Esse traço de união, que na antigüidade teria faltado ao Espiritismo, hoje existe nas publicações que vão a toda parte, condensando, sob uma forma única, concisa e metódica, o ensino dado universalmente sob formas múltiplas e nas diversas línguas.
 
 
 49. As duas primeiras revelações só podiam resultar de um ensino direto; como os homens não estivessem ainda bastante adiantados a fim de concorrerem para a sua elaboração, elas tinham que ser impostas pela fé, sob a autoridade da palavra do Mestre.
@@ -399,12 +393,7 @@ Para estender a sua solicitude a todas as criaturas, não precisa Deus lançar o
 
 # A visão de Deus
 
-31. Se Deus está em toda parte, por que não o vemos? Vê-lo-emos quando deixarmos a Terra? Tais as perguntas que se formulam todos os dias. À primeira é fácil responder. Por serem limitadas as percepções dos nossos órgãos visuais, elas os tornam inaptos à visão de certas coisas, mesmo materiais. Alguns fluidos nos fogem totalmente à visão e aos instrumentos de análise; entretanto, não duvidamos da existência deles. Vemos os efeitos da peste, mas não vemos o fluido que a transporta (1); vemos os corpos em movimento sob a influência da força de gravitação, mas não vemos essa força.
-
-__________
-
-(1) Nota da Editora: Kardec escreveu de acordo com os conhecimentos da época, antes de 1894.
-__________
+31. Se Deus está em toda parte, por que não o vemos? Vê-lo-emos quando deixarmos a Terra? Tais as perguntas que se formulam todos os dias. À primeira é fácil responder. Por serem limitadas as percepções dos nossos órgãos visuais, elas os tornam inaptos à visão de certas coisas, mesmo materiais. Alguns fluidos nos fogem totalmente à visão e aos instrumentos de análise; entretanto, não duvidamos da existência deles. Vemos os efeitos da peste, mas não vemos o fluido que a transporta; vemos os corpos em movimento sob a influência da força de gravitação, mas não vemos essa força.
 
 32. Os nossos órgãos materiais não podem perceber as coisas de essência espiritual. Unicamente com a visão espiritual é que podemos ver os Espíritos e as coisas do mundo imaterial. Somente a nossa alma, portanto, pode ter a percepção de Deus. Dar-se-á que ela o veja logo após a morte? A esse respeito, só as comunicações de além-túmulo nos podem instruir. Por elas sabemos que a visão de Deus constitui privilégio das mais purificadas almas e que bem poucas, ao deixarem o envoltório terrestre, se encontram no grau de desmaterialização necessária a tal efeito. Uma comparação vulgar o tornará facilmente compreensível.
 
@@ -670,13 +659,7 @@ Afora o movimento comum, os astros, segundo Ptolomeu, tinham movimentos próprio
 
 12. No começo do século dezesseis, Copérnico, astrônomo célebre, nascido em Thorn (Prússia), no ano de 1472 e morto no de 1543, reconsiderou as idéias de Pitágoras e concebeu um sistema que, confirmado todos os dias por novas observações, teve acolhimento favorável e não tardou a desbancar o de Ptolomeu. Segundo o sistema de Copérnico, o Sol está no centro e ao seu derredor os astros descrevem órbitas circulares, sendo a Lua um satélite da Terra.
 
-Decorrido um século, em 1609, Galileu, natural de Florença, inventa o telescópio; em 1610, descobre os quatro (1) satélites de Júpiter e lhe calcula as revoluções; reconhece que os planetas não têm luz própria como as estrelas, mas que são iluminados pelo Sol; que são esferas semelhantes à Terra; observa-lhes as fases e determina o tempo que duram as rotações deles em torno de seus eixos, oferecendo assim, por provas materiais, sanção definitiva ao sistema de Copérnico.
-
-__________
-
-(1) Nota da Editora, à 16ª edição, de 1973: Depois de Galileu, os astrônomos descobriram mais oito; são conhecidos atualmente, portanto, 12 satélites de Júpiter (4 deles com movimento retrógrado).
-
-__________
+Decorrido um século, em 1609, Galileu, natural de Florença, inventa o telescópio; em 1610, descobre os quatro satélites de Júpiter e lhe calcula as revoluções; reconhece que os planetas não têm luz própria como as estrelas, mas que são iluminados pelo Sol; que são esferas semelhantes à Terra; observa-lhes as fases e determina o tempo que duram as rotações deles em torno de seus eixos, oferecendo assim, por provas materiais, sanção definitiva ao sistema de Copérnico.
 
 
 Ruiu então a construção dos céus superpostos; reconheceu-se que os planetas são mundos semelhantes à Terra e, sem dúvida, habitados, como esta; que as estrelas são inumeráveis sóis, prováveis centros de outros tantos sistemas planetários, sendo o próprio Sol reconhecido como uma estrela, centro de um turbilhão de planetas que se lhe acham sujeitos.
@@ -749,7 +732,7 @@ Em compensação, fez surgir considerável número de princípios, até então d
 
 __________
 
-(1) Os principais corpos simples são: entre os não-metálicos, o oxigênio, o hidrogênio, o azoto, o cloro, o carbono, o fósforo, o enxofre, o iodo; entre os metálicos, o ouro, a prata, a platina, o mercúrio, o chumbo, o estanho, o zinco, o ferro, o cobre, o arsênico, o sódio, o potássio, o cálcio, o alumínio, etc. (Vide nota especial à pág. 138.)
+(1) Os principais corpos simples são: entre os não-metálicos, o oxigênio, o hidrogênio, o azoto, o cloro, o carbono, o fósforo, o enxofre, o iodo; entre os metálicos, o ouro, a prata, a platina, o mercúrio, o chumbo, o estanho, o zinco, o ferro, o cobre, o arsênico, o sódio, o potássio, o cálcio, o alumínio, etc.
 
 __________
 
@@ -867,17 +850,11 @@ Para melhor compreender-se o seu estado geológico, pode ele ser comparado a um 
 
 __________
 
-(1) Esta teoria da Lua, nova inteiramente, explica, pela lei da gravitação, o motivo por que esse astro apresenta sempre a mesma face para a Terra. Tendo o centro de gravidade num dos pontos de sua superfície, em vez de estar no centro da esfera, e sendo, em conseqüência, atraído para a Terra por uma força maior do que a que atrai as partes mais leves, a Lua pode ser tida como uma dessas figuras chamadas vulgarmente João-paulino, que se levantam constantemente sobre a sua base, ao passo que os planetas, cujo centro de gravidade está a distâncias iguais da superfície, giram regularmente sobre o próprio eixo. Os fluidos vivificantes, gasosos ou líquidos, por virtude da sua leveza especifica, se encontrariam acumulados no hemisfério superior, perenemente oposto à Terra. O hemisfério inferior, o único que vemos, seria desprovido de tais fluidos e, por isso, impróprio à vida que, entretanto, reinaria no outro. Se, pois, o hemisfério superior é habitado, seus habitantes jamais viram a Terra, a menos que excursionem pelo outro, o que lhes seria impossível, desde que este carece das condições indispensáveis à vitalidade. Por muito racional e científica que seja essa teoria, como ainda não foi confirmada por nenhuma observação direta, somente a título de hipótese pode ser aceita e como idéia capaz de servir de baliza à Ciência. Não se pode, porém, deixar de convir em que é a única, até ao presente, que dá uma explicação satisfatória das particularidades que apresenta o globo lunar. (Vide nota especial à pág. 139.)
+(1) Esta teoria da Lua, nova inteiramente, explica, pela lei da gravitação, o motivo por que esse astro apresenta sempre a mesma face para a Terra. Tendo o centro de gravidade num dos pontos de sua superfície, em vez de estar no centro da esfera, e sendo, em conseqüência, atraído para a Terra por uma força maior do que a que atrai as partes mais leves, a Lua pode ser tida como uma dessas figuras chamadas vulgarmente João-paulino, que se levantam constantemente sobre a sua base, ao passo que os planetas, cujo centro de gravidade está a distâncias iguais da superfície, giram regularmente sobre o próprio eixo. Os fluidos vivificantes, gasosos ou líquidos, por virtude da sua leveza especifica, se encontrariam acumulados no hemisfério superior, perenemente oposto à Terra. O hemisfério inferior, o único que vemos, seria desprovido de tais fluidos e, por isso, impróprio à vida que, entretanto, reinaria no outro. Se, pois, o hemisfério superior é habitado, seus habitantes jamais viram a Terra, a menos que excursionem pelo outro, o que lhes seria impossível, desde que este carece das condições indispensáveis à vitalidade. Por muito racional e científica que seja essa teoria, como ainda não foi confirmada por nenhuma observação direta, somente a título de hipótese pode ser aceita e como idéia capaz de servir de baliza à Ciência. Não se pode, porém, deixar de convir em que é a única, até ao presente, que dá uma explicação satisfatória das particularidades que apresenta o globo lunar.
 
 __________
 
-26. O número e o estado dos satélites de cada planeta têm variado de acordo com as condições especiais em que eles se formaram. Alguns não deram origem a nenhum astro secundário, como se verifica com Mercúrio, Vênus e Marte (2), ao passo que outros, como a Terra, Júpiter, Saturno, etc., formaram um ou vários desses astros secundários.
-
-__________
-
-(2) Nota da Editora: Em 1877, foram descobertos dois satélites de Marte: Fobos e Deimos.
-
-__________
+26. O número e o estado dos satélites de cada planeta têm variado de acordo com as condições especiais em que eles se formaram. Alguns não deram origem a nenhum astro secundário, como se verifica com Mercúrio, Vênus e Marte, ao passo que outros, como a Terra, Júpiter, Saturno, etc., formaram um ou vários desses astros secundários.
 
 27. Além de seus satélites ou luas, o planeta Saturno apresenta o fenômeno especial do anel que, visto de longe, parece cercá-lo de uma como auréola branca. Esse anel é, com efeito, o resultado de uma separação que se operou no equador de Saturno, ainda nos tempos primitivos, do mesmo modo que uma zona equatorial se escapou da Terra para formar o seu satélite. A diferença consiste em que o anel de Saturno se formou, em todas as suas partes, de moléculas homogêneas, provavelmente já em certo estado de condensação, e pode, dessa maneira, continuar o seu movimento de rotação no mesmo sentido e em tempo quase igual ao do que anima o planeta. Se um dos pontos desse anel houvesse ficado mais denso do que outro, uma ou muitas aglomerações de substância se teriam subitamente operado e Saturno contaria muitos satélites a mais. Desde a época da sua formação, esse anel se solidificou, do mesmo modo que os outros corpos planetários.
 
@@ -1026,17 +1003,6 @@ Não vejais, pois, em, torno de cada um dos sóis do espaço, apenas sistemas pl
 
 Do fato de que a vossa natureza animada começa no zoófito para terminar no homem, de que a atmosfera alimenta a vida terrestre, de que o elemento líquido a renova incessantemente, de que as vossas estações fazem se sucedam nessa vida os fenômenos que as distinguem, não concluais que os milhões e milhões de terras que rolam pela amplidão sejam semelhantes à que habitais. Longe disso, aquelas diferem, de acordo com as diversas condições que lhes foram prescritas e de acordo com o papel que a cada uma coube no cenário do mundo. São pedrarias variegadas de um imenso mosaico, as diversificadas flores de admirável parque.
 
-Notas especiais da Editora, à 16ª edição, de 1973 - Corpos simples: A respeito dos corpos simples, a que se referiu o Codificador à pág. 108, é conveniente, para maiores detalhes, o exame da "classificacão periódica natural dos elementos", de Mendeleiev (Grande Enciclopédia Delta Larousse, pág. 2.361, Rio, 1971). E, para interessantes conclusões adicionais, será valiosa a leitura dos caps. XV (A evolução da matéria por individualidades químicas - O hidrogênio e as nebulosas), XVI (A série das individuações químicas, de H a U, por peso atômico e isovalências periódicas) e XVII (A estequiogênese e as espécies químicas desconhecidas) de "A Grande Síntese", obra mediúnica de Pietro Ubaldi, traduzida por Guillon Ribeiro, edição de 1939, da FEB.
-
-Teoria da Lua: Em face da teoria da Lua, descrita no cap. VI, itens 24 e 25, e do comentário do Codificador na respectiva nota de rodapé, à pág. 121, de que tal teoria somente a título de hipótese pode ser admitida, não obstante ter sido ela a única, até então, que dava explicação satisfatória sobre a esfera lunar, - oferecemos ao leitor conclusões de cientistas modernos, nas obras adiante indicadas, visando a facilitar-lhes a apreensão rápida e sintética do assunto:
-
-a - A TERRA, OS PLANETAS E AS ESTRELAS, de K. E. Edgeworth, Editorial Verbo, Lisboa, 1964, pág. 37/38 e 40: "Um ponto interessante acerca da Lua, com o qual todos estamos familiarizados, é que ela volta sempre a mesma face para a Terra. Outro aspecto, menos conhecido mas também de considerável interesse, e de não menos considerável importância, é a forma do equador lunar: em vez de ser circular, como no caso da Terra, o equador da Lua é elíptico, com o eixo maior apontado para nós. A explicação admitida para tal fato é que o corpo da Lua foi originalmente suficientemente plástico para permitir esta particular modelagem na sua forma, e que tal modelagem ocorreu quando o satélite se encontrava muito mais perto da Terra que nos dias de hoje. A forma atual corresponderia a um dia lunar muito mais curto, equivalente a 3 1/2 dias dos nossos, e supõe-se que a onda de maré, arrefecida quase subitamente, deu à Lua esta forma particular para todo o sempre." "...a rotação da Lua foi-se atrasando de tal modo que o dia lunar veio a coincidir com o mês lunar; por isso a Lua volta sempre a mesma face para a Terra".
-b - ASTRONOMIE, LES ASTRES, L'UNIVERS, de L. Rudaux e G. de Vaucouleurs, Librairie Larousse, Paris, 1948, pág. 118/120: Os autores examinam muitos detalhes, fornecem ilustrações e concluem identicamente ao supra-exposto.
-c - ASTRONOMIA E ASTRONÁUTICA - DICIONÁRIO BRASILEIRO, do Pe. Jorge O'Grady de Paiva, Rio, 1969, pág. 145, ed. do autor: "... Movimentos - 2 principais: rotação e revolução, aquele em torno do eixo e, este, à volta da Terra. Característica desse duplo movimento é fazer-se no mesmo período, durante 1 mês, pelo que o dia e a noite lunares são, quase, de 1 quinzena; é, também, o motivo de nos mostrar, sempre, a mesma face".
-d - GRANDE ENCICLOPÉDIA DELTA LAROUSSE, vol. 9, pág. 4.106, Rio, 1971: "A Lua é animada de um movimento de rotação em torno de si mesma, num eixo inclinado de 83°30' sobre o plano da órbita. A duração da rotação é exatamente igual à duração de sua revolução em torno da Terra. Por isso a Lua apresenta sempre a mesma face para a Terra.
-
-Diante do exposto, aguardemos ulteriores manifestações da Ciência sobre a teoria contida em "A Gênese", de Allan Kardec esperando que as missões do Programa Apolo - de pousos de pesquisadores-astronautas no solo lunar -, realizadas com êxito, venham a contribuir, após rigorosa análise de quanto foi conseguido coletar, com conclusões novas para a formulação de outra, ou para a confirmação de uma das existentes teorias a respeito da Lua.
-
 ---
 
 
@@ -1121,13 +1087,7 @@ Aliás, é muito variável a espessura da crosta terrestre, porquanto há zonas,
 
 17. Assim sendo, evidente se torna que o primitivo estado de fluidez ou de flacidez da Terra há de ter tido como causa a ação do calor e não a da água. Em sua origem, pois, a Terra era uma massa incandescente. Em virtude da irradiação do calórico, deu-se o que se dá com toda matéria em fusão: ela esfriou pouco a pouco, principiando o resfriamento, como era natural, pela superfície, que então endureceu, ao passo que o interior se conservou fluido. Pode-se assim comparar a Terra a um bloco de carvão ao sair ígneo da fornalha e cuja superfície se apaga e resfria, ao contacto do ar, mantendo-se-lhe o interior em estado de ignição, conforme se verificará, quebrando-o.
 
-18. Na época em que o globo terrestre era uma massa incandescente, não continha nenhum átomo a mais, nem a menos do que hoje (1); apenas, sob a influência da alta temperatura, a maior parte das substâncias que a compõem e que vemos sob a forma de líquidos ou de sólidos, de terras, de pedras, de metais e de cristais se achavam em estado muito diferente. Sofreram unicamente uma transformação. Em consequência do resfriamento, os elementos formaram novas combinações. O ar, enormemente dilatado, decerto se estendia a uma distância imensa; toda a água, forçosamente transformada em vapor, se encontrava misturada com o ar; todas as matérias suscetíveis de se volatilizarem, tais como os metais, o enxofre, o carbono, se achavam em estado de gás. O da atmosfera nada tinha, portanto, de comparável ao que é hoje; a densidade de todos esses vapores lhe dava uma opacidade que nenhum raio de sol podia atravessar. Se nessa época um ser vivo pudesse existir na superfície do planeta, apenas seria iluminado pelos revérberos sinistros da fornalha que lhe estava sob os pés e da atmosfera esbraseada; ele nem sequer suspeitaria da existência do Sol.
-
-__________
-
-(1) Nota da Editora: Parece-nos que Kardec se referia apenas à Terra propriamente dita, não levando em conta os aerólitos e a poeira cósmica que a ela se vêm juntando.
-
-__________
+18. Na época em que o globo terrestre era uma massa incandescente, não continha nenhum átomo a mais, nem a menos do que hoje; apenas, sob a influência da alta temperatura, a maior parte das substâncias que a compõem e que vemos sob a forma de líquidos ou de sólidos, de terras, de pedras, de metais e de cristais se achavam em estado muito diferente. Sofreram unicamente uma transformação. Em consequência do resfriamento, os elementos formaram novas combinações. O ar, enormemente dilatado, decerto se estendia a uma distância imensa; toda a água, forçosamente transformada em vapor, se encontrava misturada com o ar; todas as matérias suscetíveis de se volatilizarem, tais como os metais, o enxofre, o carbono, se achavam em estado de gás. O da atmosfera nada tinha, portanto, de comparável ao que é hoje; a densidade de todos esses vapores lhe dava uma opacidade que nenhum raio de sol podia atravessar. Se nessa época um ser vivo pudesse existir na superfície do planeta, apenas seria iluminado pelos revérberos sinistros da fornalha que lhe estava sob os pés e da atmosfera esbraseada; ele nem sequer suspeitaria da existência do Sol.
 
 
 # Período primário
@@ -1211,13 +1171,7 @@ O teleossauro, que mais se aproxima dos crocodilos atuais, parecendo estes um se
 
 O megalossauro, grande lagarto, espécie de crocodilo, de 14 a 15 metros de comprimento. Essencialmente carnívoro, nutria-se de reptis, de pequenos crocodilos e de tartarugas. Sua formidável mandíbula era armada de dentes em forma de lâmina de podadeira, de gume duplo, recurvados para trás, de tal jeito que, uma vez enterrados na presa, impossível se tornaria a esta desprender-se.
 
-O iguanodonte, o maior dos lagartos que já apareceram na Terra. Tinha de 20 a 25 metros da cabeça à extremidade da cauda e sobre o focinho um chifre ósseo, semelhante ao do iguano da atualidade, do qual parece que não differia senão pelo tamanho. O último tem apenas 1 metro de comprido. A forma dos dentes prova que ele era herbívoro e a dos pés que era animal terrestre. (2)
-
-__________
-
-(2) Nota da Editora, à 16ª edição, de 1973: Somente após a desencarnação do autor, ocorrida em 1869, foram descobertos, na Inglaterra, fragmentos suficientes à montagem de um exemplar completo, pelos paleontólogos, permitindo melhor elucidar detalhes da descrição desse dinossauro. Ficou, então, claro que ele tinha uma calosidade óssea sobre o focinho, como os iguanídeos uma crista espinhosa no dorso, inexistindo chifres, que, no entanto, eram bastante evidentes em outros monstros, como nos saurópodos.
-
-__________
+O iguanodonte, o maior dos lagartos que já apareceram na Terra. Tinha de 20 a 25 metros da cabeça à extremidade da cauda e sobre o focinho um chifre ósseo, semelhante ao do iguano da atualidade, do qual parece que não differia senão pelo tamanho. O último tem apenas 1 metro de comprido. A forma dos dentes prova que ele era herbívoro e a dos pés que era animal terrestre.
 
 
 O pterodáctilo, animal estranho, do tamanho de um cisne, participando, simultaneamente, do reptil pelo corpo, do pássaro pela cabeça e do morcego pela membrana carnuda que lhe religava os dedos prodigiosamente longos. Essa membrana lhe servia de pára-quedas quando se precipitava sobre a presa do alto de uma árvore ou de um rochedo. Não possuía bico córneo, como os pássaros, mas os ossos das mandíbulas, do comprimento da metade do corpo e guarnecidos de dentes, terminavam em ponta como um bico.
@@ -1357,13 +1311,7 @@ __________
 __________
 
 
-3º Ao tempo de Buffon, somente se conheciam os seis planetas de que os antigos eram conhecedores: Mercúrio, Vênus, Terra, Marte, Júpiter e Saturno. Descobriram-se depois outros em grande número, três dos quais, principalmente, Juno, Ceres e Palas, têm suas órbitas inclinadas de 13, 10 e 34 graus, o que não concorda com um movimento único de projeção. (2)
-
-__________
-
-(2) Nota da Editora: Os planetóides Juno, Ceres e Palas, bem como centenas de outros, estão localizados entre as órbitas de Júpiter e Marte.
-
-__________
+3º Ao tempo de Buffon, somente se conheciam os seis planetas de que os antigos eram conhecedores: Mercúrio, Vênus, Terra, Marte, Júpiter e Saturno. Descobriram-se depois outros em grande número, três dos quais, principalmente, Juno, Ceres e Palas, têm suas órbitas inclinadas de 13, 10 e 34 graus, o que não concorda com um movimento único de projeção.
 
 
 4º Reconheceram-se absolutamente inexatos os cálculos de Buffon acerca do resfriamento, desde que Fourier descobriu a lei do decrescimento do calor. A Terra não precisou apenas de 74.000 anos para chegar à sua temperatura atual, mas de alguns milhões de anos. 5º Buffon unicamente considerou o calor central da Terra, sem levar em conta o dos raios solares. Ora, é sabido hoje, em presença de dados científicos de rigorosa precisão, obtidos pela experiência, que, em virtude da espessura da crosta terrestre, o calor interno do globo não contribui, de há muito, senão em parcela insignificante, para a temperatura da superfície exterior. São periódicas as variações que essa temperatura sofre e devidas à ação preponderante do calor solar (cap. VII, nº 25). Permanente que é o efeito dessa causa, ao passo que o do calor central é nulo, ou quase nulo, a diminuição deste não pode trazer à superfície da Terra sensíveis modificações. Para que a Terra se tornasse inabitável pelo resfriamento, fora necessária a extinção do Sol. (1)
@@ -2356,13 +2304,7 @@ __________
 __________
 
 
-15. Sendo os fluidos o veículo do pensamento, este atua sobre os fluidos como o som sobre o ar; eles nos trazem o pensamento, como o ar nos traz o som. Pode-se pois dizer, sem receio de errar, que há, nesses fluidos, ondas e raios de pensamentos, que se cruzam sem se confundirem, como há no ar ondas e raios (2) sonoros.
-
-__________
-
-(2) Nota da Editora, à 16ª edição, de 1973: Como consta no original francês. Usaríamos o termo vibrações, definido com clareza nos modernos dicionários e plenamente consagrado na nossa literatura espírita.
-
-__________
+15. Sendo os fluidos o veículo do pensamento, este atua sobre os fluidos como o som sobre o ar; eles nos trazem o pensamento, como o ar nos traz o som. Pode-se pois dizer, sem receio de errar, que há, nesses fluidos, ondas e raios de pensamentos, que se cruzam sem se confundirem, como há no ar ondas e raios sonoros.
 
 
 Há mais: criando imagens fluídicas, o pensamento se reflete no envoltório perispirítico, como num espelho; toma nele corpo e aí de certo modo se fotografa. Tenha um homem, por exemplo, a idéia de matar a outro: embora o corpo material se lhe conserve impassível, seu corpo fluídico é posto em ação pelo pensamento e reproduz todos os matizes deste último; executa fluidicamente o gesto, o ato que intentou praticar. O pensamento cria a imagem da vítima e a cena inteira é pintada, como num quadro, tal qual se lhe desenrola no espírito.
@@ -2532,21 +2474,9 @@ __________
 __________
 
 
-36. É de notar-se que as aparições tangíveis só têm da matéria carnal as aparências; não poderiam ter dela as qualidades. Em virtude da sua natureza fluídica, não podem ter a coesão da matéria, porque, em realidade, não há nelas carne. Formam-se instantaneamente e instantaneamente desaparecem, ou se evaporam pela desagregação das moléculas fluídicas (2). Os seres que se apresentam nessas condições não nascem, nem morrem, como os outros homens. São vistos e deixam de ser vistos, sem que se saiba donde vêm, como vieram, nem para onde vão. Ninguém os poderia matar, nem prender, nem encarcerar, visto carecerem de corpo carnal. Atingiriam o vácuo os golpes que se lhes desferissem.
+36. É de notar-se que as aparições tangíveis só têm da matéria carnal as aparências; não poderiam ter dela as qualidades. Em virtude da sua natureza fluídica, não podem ter a coesão da matéria, porque, em realidade, não há nelas carne. Formam-se instantaneamente e instantaneamente desaparecem, ou se evaporam pela desagregação das moléculas fluídicas. Os seres que se apresentam nessas condições não nascem, nem morrem, como os outros homens. São vistos e deixam de ser vistos, sem que se saiba donde vêm, como vieram, nem para onde vão. Ninguém os poderia matar, nem prender, nem encarcerar, visto carecerem de corpo carnal. Atingiriam o vácuo os golpes que se lhes desferissem.
 
-__________
-
-(2) Nota da Editora: As materializações prolongadas, quais as verificadas por William Crookes, não eram, então, conhecidas.
-
-__________
-
-Tal o caráter dos agêneres, com os quais se pode confabular, sem suspeitar de que eles o sejam, mas que não demoram longo tempo entre os humanos e não podem tornar-se comensais de uma casa, nem figurar entre os membros de uma família. (1)
-
-__________
-
-(1) Nota da Editora: Segundo a Bíblia, este fato se deu na família de Tobias. (Ver "O Livro de Tobias".)
-
-__________
+Tal o caráter dos agêneres, com os quais se pode confabular, sem suspeitar de que eles o sejam, mas que não demoram longo tempo entre os humanos e não podem tornar-se comensais de uma casa, nem figurar entre os membros de uma família.
 
 
 Ao demais, denotam sempre, em suas atitudes, qualquer coisa de estranho e de insólito que deriva ao mesmo tempo da materialidade e da espiritualidade: neles, o olhar é simultaneamente vaporoso e brilhante, carece da nitidez do olhar através dos olhos da carne; a linguagem, breve e quase sempre sentenciosa, nada tem do brilho e da volubilidade da linguagem humana; a aproximação deles causa uma sensação singular e indefinível de surpresa, que inspira uma espécie de temor; e quem com eles se põe em contacto, embora os tome por indivíduos quais todos os outros, é levado a dizer involuntariamente: Ali está uma criatura singular. (2)
@@ -3175,8 +3105,6 @@ __________
 
 (1) Não falamos do mistério da encarnação, com o qual não temos que nos ocupar aqui e que será examinado ulteriormente.
 
-Nota da Editora: Kardec, em vida, não pôde cumprir esta promessa, visto que, no ano seguinte, ao dar publicação a esta obra, foi chamado à Pátria Espiritual.
-
 __________
 
 
@@ -3186,23 +3114,11 @@ Após o suplício de Jesus, seu corpo se conservou inerte e sem vida; foi sepult
 
 Por virtude das suas propriedades materiais, o corpo carnal é a sede das sensações e das dores físicas, que repercutem no centro sensitivo ou Espírito. Quem sofre não é o corpo, é o Espírito recebendo o contragolpe das lesões ou alterações dos tecidos orgânicos. Num corpo sem Espírito, absolutamente nula é a sensação. Pela mesma razão, o Espírito, sem corpo material, não pode experimentar os sofrimentos, visto que estes resultam da alteração da matéria, donde também forçoso é se conclua que, se Jesus sofreu materialmente, do que não se pode duvidar, é que ele tinha um corpo material de natureza semelhante ao de toda gente.
 
-66. Aos fatos materiais juntam-se fortíssimas considerações morais. Se as condições de Jesus, durante a sua vida, fossem as dos seres fluídicos, ele não teria experimentado nem a dor, nem as necessidades do corpo. Supor que assim haja sido é tirar-lhe o mérito da vida de privações e de sofrimentos que escolhera, como exemplo de resignação. Se tudo nele fosse aparente, todos os atos de sua vida, a reiterada predição de sua morte, a cena dolorosa do Jardim das Oliveiras, sua prece a Deus para que lhe afastasse dos lábios o cálice de amarguras, sua paixão, sua agonia, tudo, até ao último brado, no momento de entregar o Espírito, não teria passado de vão simulacro, para enganar com relação à sua natureza e fazer crer num sacrifício ilusório de sua vida, numa comédia indigna de um homem simplesmente honesto, indigna, portanto, e com mais forte razão de um ser tão superior. Numa palavra: ele teria abusado da boa-fé dos seus contemporâneos e da posteridade. Tais as conseqüências lógicas desse sistema, conseqüências inadmissíveis, porque o rebaixariam moralmente, em vez de o elevarem. (1)
-
-__________
-
-(1) Nota da Editora: Diante das comunicações e dos fenômenos surgidos após a partida de Kardec, concluiu-se que não houve realmente vão simulacro, como igualmente não houve simulacro de Jesus, após a sua morte, ao pronunciar as palavras que foram registradas por Lucas (24:39): - "Sou eu mesmo, apalpai-me e vede, porque um Espírito não tem carne nem osso, como vedes que eu tenho."
-
-__________
+66. Aos fatos materiais juntam-se fortíssimas considerações morais. Se as condições de Jesus, durante a sua vida, fossem as dos seres fluídicos, ele não teria experimentado nem a dor, nem as necessidades do corpo. Supor que assim haja sido é tirar-lhe o mérito da vida de privações e de sofrimentos que escolhera, como exemplo de resignação. Se tudo nele fosse aparente, todos os atos de sua vida, a reiterada predição de sua morte, a cena dolorosa do Jardim das Oliveiras, sua prece a Deus para que lhe afastasse dos lábios o cálice de amarguras, sua paixão, sua agonia, tudo, até ao último brado, no momento de entregar o Espírito, não teria passado de vão simulacro, para enganar com relação à sua natureza e fazer crer num sacrifício ilusório de sua vida, numa comédia indigna de um homem simplesmente honesto, indigna, portanto, e com mais forte razão de um ser tão superior. Numa palavra: ele teria abusado da boa-fé dos seus contemporâneos e da posteridade. Tais as conseqüências lógicas desse sistema, conseqüências inadmissíveis, porque o rebaixariam moralmente, em vez de o elevarem.
 
 Jesus, pois, teve, como todo homem, um corpo carnal e um corpo fluídico, Q que é atestado pelos fenômenos materiais e pelos fenômenos psíquicos que lhe assinalaram a existência.
 
-67. Não é nova essa idéia sobre a natureza do corpo de Jesus. No quarto século, Apolinário, de Laodicéia, chefe da seita dos apolinaristas, pretendia que Jesus não tomara um corpo como o nosso, mas um corpo impassível, que descera do céu ao seio da santa Virgem e que não nascera dela; que, assim, Jesus não nascera, não sofrera e não morrera, senão em aparência. Os apolinaristas foram anatematizados no concílio de Alexandria, em 360; no de Roma, em 374; e no de Constantinopla, em 381. Tinham a mesma crença os Docetas (do grego dokein, aparecer), seita numerosa dos Gnósticos, que subsistiu durante os três primeiros séculos. (1)
-
-__________
-
-(1) Nota da Editora: Não somente foram anatematizados os apolinaristas, mas também os reencarnacionistas e os que se põem em comunicação com os mortos.
-
-__________
+67. Não é nova essa idéia sobre a natureza do corpo de Jesus. No quarto século, Apolinário, de Laodicéia, chefe da seita dos apolinaristas, pretendia que Jesus não tomara um corpo como o nosso, mas um corpo impassível, que descera do céu ao seio da santa Virgem e que não nascera dela; que, assim, Jesus não nascera, não sofrera e não morrera, senão em aparência. Os apolinaristas foram anatematizados no concílio de Alexandria, em 360; no de Roma, em 374; e no de Constantinopla, em 381. Tinham a mesma crença os Docetas (do grego dokein, aparecer), seita numerosa dos Gnósticos, que subsistiu durante os três primeiros séculos.
 
 
 ---
@@ -3423,14 +3339,8 @@ Que diria o Cristo, se viesse hoje entre nós? Se visse os que se dizem seus rep
 
 32. Por essas palavras, Jesus claramente anuncia que os homens um dia se unirão por uma crença única; mas, como poderá efetuar-se essa união? Difícil parecerá isso, tendo-se em vista as diferenças que existem entre as religiões, o antagonismo que elas alimentam entre seus adeptos, a obstinação que manifestam em se acreditarem na posse exclusiva da verdade. Todas querem a unidade, mas cada uma se lisonjeia de que essa unidade se fará em seu proveito e nenhuma admite a possibilidade de fazer qualquer concessão, no que respeita às suas crenças.
 
-Entretanto, a unidade se fará em religião, como já tende a fazer-se socialmente, politicamente, comercialmente, pela queda das barreiras que separam os povos, pela assimilação dos costumes, dos usos, da línguagem (1). Os povos do mundo inteiro já confraternizam, como os das províncias de um mesmo império. Pressente-se essa unidade e todos a desejam. Ela se fará pela força das coisas, porque há de tornar-se uma necessidade, para que se estreitem os laços da fraternidade entre as nações; far-se-á pelo desenvolvimento da razão humana, que se tornará apta a compreender a puerilidade de todas as dissidências; pelo progresso das ciências, a demonstrar cada dia mais os erros materiais sobre que tais dissidências assentam e a destacar pouco a pouco das suas fiadas as pedras estragadas. Demolindo nas religiões o que é obra dos homens e fruto de sua ignorância das leis da Natureza, a Ciência não poderá destruir, mau grado à opinião de alguns, o que é obra de Deus e eterna verdade. Afastando os acessórios, ela prepara as vias para a unidade.
+Entretanto, a unidade se fará em religião, como já tende a fazer-se socialmente, politicamente, comercialmente, pela queda das barreiras que separam os povos, pela assimilação dos costumes, dos usos, da línguagem. Os povos do mundo inteiro já confraternizam, como os das províncias de um mesmo império. Pressente-se essa unidade e todos a desejam. Ela se fará pela força das coisas, porque há de tornar-se uma necessidade, para que se estreitem os laços da fraternidade entre as nações; far-se-á pelo desenvolvimento da razão humana, que se tornará apta a compreender a puerilidade de todas as dissidências; pelo progresso das ciências, a demonstrar cada dia mais os erros materiais sobre que tais dissidências assentam e a destacar pouco a pouco das suas fiadas as pedras estragadas. Demolindo nas religiões o que é obra dos homens e fruto de sua ignorância das leis da Natureza, a Ciência não poderá destruir, mau grado à opinião de alguns, o que é obra de Deus e eterna verdade. Afastando os acessórios, ela prepara as vias para a unidade.
 
-
-__________
-
-(1) Nota da Editora: Kardec pressentia a supressão das barreiras lingüísticas vinte anos antes do aparecimento do Esperanto, quando Zamenhof tinha somente sete anos de idade. Hoje a profecia se cumpre sob nossos olhos com o progresso constante do Esperanto.
-
-__________
 
 
 A fim de chegarem a esta, as religiões terão que encontrar-se num terreno neutro, se bem que comum a todas; para isso, todas terão que fazer concessões e sacrifícios mais ou menos importantes, conformemente à multiplicidade dos seus dogmas particulares. Mas, em virtude do processo de imutabilidade que todas professam, a iniciativa das concessões não poderá partir do campo oficial; em lugar de tomarem no alto o ponto de partida, tomá-lo-ão em baixo por iniciativa individual. Desde algum tempo, um movimento se vem operando de descentralização, tendente a adquirir irresistível força. O princípio da imutabilidade, que as religiões hão sempre considerado uma égide conservadora, tornar-se-á elemento de destruição, dado que, imobilizando-se, ao passo que a sociedade caminha para a frente, os cultos serão ultrapassados e depois absorvidos pela corrente das idéias de progressão.
