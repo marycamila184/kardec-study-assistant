@@ -387,7 +387,7 @@ São João Evangelista, Santo Agostinho, São Vicente de Paulo, São Luís, O Es
 
 # Deus e o infinito
 
-1. Que é Deus? “Deus é a inteligência suprema, causa primária de todas as coisas” (1). (Vide Nota Especial n° 1, da Editora (FEB), à pág. 494.)
+1. Que é Deus? “Deus é a inteligência suprema, causa primária de todas as coisas” (1).
 
 ________
 
@@ -4408,13 +4408,7 @@ Efetivamente, a Ciência demonstra a impossibilidade da ressurreição, segundo 
 
 # Paraíso, inferno e purgatório
 
-1012. Haverá no Universo lugares circunscritos para as penas e gozos dos Espíritos segundo seus merecimentos? (1)
-
-_______________
-
-(1) Vide Nota Especial n° 2, da Editora (FEB), à pág. 494.
-
-_______________
+1012. Haverá no Universo lugares circunscritos para as penas e gozos dos Espíritos segundo seus merecimentos?
 
 “Já respondemos a esta pergunta. As penas e os gozos são inerentes ao grau de perfeição dos Espíritos. Cada um tira de si mesmo o princípio de sua felicidade ou de sua desgraça. E como eles estão por toda parte, nenhum lugar circunscrito ou fechado existe especialmente destinado a uma ou outra coisa. Quanto aos encarnados, esses são mais ou menos felizes ou desgraçados, conforme é mais ou menos adiantado o mundo em que habitam.”
 
@@ -4563,14 +4557,3 @@ O argumento supremo deve ser a razão. A moderação garantirá melhor a vitóri
 
 “Por bem largo tempo, os homens se têm estraçalhado e anatematizado mutuamente em nome de um Deus de paz e misericórdia, ofendendo‑O com semelhante sacrilégio. O Espiritismo é o laço que um dia os unirá, porque lhes mostrará onde está a verdade, onde o erro. Durante muito tempo, porém, ainda haverá escribas e fariseus que O negarão, como negaram o Cristo. Quereis saber sob a influência de que Espíritos estão as diversas seitas que  entre si fizeram partilha do mundo? Julgai‑o pelas suas obras e pelos seus princípios. Jamais os bons Espíritos foram os instigadores do mal; jamais aconselharam ou legitimaram o assassínio e a violência; jamais estimularam os ódios dos partidos, nem a sede das riquezas e das honras, nem a avidez dos bens da Terra. Os que são bons, humanitários e benevolentes para com todos, esses os Seus prediletos e prediletos de Jesus, porque seguem a estrada que este lhes indicou para chegarem até Ele. - SANTO AGOSTINHO.
 
-_________
-
-Nota Especial n°1 (à 34ª edição, em 1974), a que faz remissão a pág. 51:
-
-A definição dada na resposta à questão n° 1 de “O Livro dos Espíritos” ‑ cause première ‑ vem sendo tradicionalmente registrada nas traduções publicadas pela FEB, ou sob sua licença e responsabilidade, em língua portuguesa, como causa primária, embora haja quem prefira grafá‑la como causa primeira, solução alternativa para mero caso de semântica. Além da de Guillon Ribeiro, foram examinadas as traduções das edições publicadas em 1904 e 1889, bem assim a de Fortúnio ‑ pseudônimo de Joaquim Carlos Travassos ‑ (B. L. Garnier, Editor, Rio, 1875), que é a da 1ª edição em língua portuguesa lançada no Brasil (vide “Reformador” de 1952, págs. 98/99, e de 1973, págs. 230 e segs.), todas norteadas por idêntico critério quanto ao detalhe citado. Com os melhores dicionaristas, no caso, está Domingos de Azevedo, autor do “Grande Dicionário Francês‑Português”, Livraria Bertrand, Lisboa, 1952, 2° volume, pág. 1160: “ premier, ière (...) | | Fig. La cause première, a causa primária, Deus.”
-
-Nota Especial n°2 (à 34ª edição, em 1974), referida à pág. 472:
-
-Em edições anteriores a esta, as questões n°s 1012 a 1019 figuraram sob os n°s 1011 a 1018, respectivamente, sem ter sido atribuído número à questão imediatamente seguinte à de n° 1010, mantendo‑se, não obstante, o texto em sua incolumidade original. O lapso, nasceu, no passado, de compreensível equívoco, pois na seqüência da numeração das questões o Codificador salteou o n° 1011 na 2ª edição francesa, definitiva, de março de 1860. Todavia, o texto foi mantido assim, mesmo nas quatorze edições que se seguiram até a desencarnação de Allan Kardec.
-
-_________

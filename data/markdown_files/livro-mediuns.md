@@ -265,13 +265,7 @@ Tão verdade é isto que, em dez pessoas completamente novatas no assunto, que a
 
 3º-O Livro dos Médiuns. Destina-se a guiar os que queiram entregar-se à prática das manifestações, dando-lhes conhecimento dos meios próprios para se comunicarem com os Espíritos. E um guia, tanto para os médiuns, como para os evocadores, e o complemento de O Livro dos Espíritos.
 
-4º-A Revue Spirite. Variada coletânea de fatos, de explicações teóricas e de trechos isolados, que completam o que se encontra nas duas obras precedentes, formando-lhes, de certo modo, a aplicação. Sua leitura pode fazer-se simultaneamente com a daquelas obras, porém, mais proveitosa será, e, sobretudo, mais inteligível, se for feita depois de O Livro dos Espíritos. (1) 
-
-__________
-
-(1) Nota da Editora FEB: De Kardec são ainda as obras: O Evangelho segundo o Espiritismo. - O Céu e o Inferno. - A Gênese. - Obras Póstumas.
-
-__________
+4º-A Revue Spirite. Variada coletânea de fatos, de explicações teóricas e de trechos isolados, que completam o que se encontra nas duas obras precedentes, formando-lhes, de certo modo, a aplicação. Sua leitura pode fazer-se simultaneamente com a daquelas obras, porém, mais proveitosa será, e, sobretudo, mais inteligível, se for feita depois de O Livro dos Espíritos. 
 
 Isto pelo que nos diz respeito. Os que desejem tudo conhecer de uma ciência devem necessariamente ler tudo o que se ache escrito sobre a matéria, ou, pelo menos, o que haja de principal, não se limitando a um único autor. Devem mesmo ler o pró e o contra, as críticas como as apologias, inteirar-se dos diferentes sistemas, a fim de poderem julgar por comparação.
 
@@ -1078,15 +1072,7 @@ Dirão talvez que ambos tinham o espírito despertado pela idéia da união prop
 
 119. Voltemos ao nosso assunto. Isolado do corpo, o Espírito de um vivo pode, como o de um morto, mostrar-se com todas as aparências da realidade. Demais, pelas mesmas causas que hemos exposto, pode adquirir momentânea tangibilidade. Este fenômeno, conhecido pelo nome de bicorporeidade, foi que deu azo às histórias de homens duplos, isto é, de Indivíduos cuja presença simultânea em dois lugares diferentes se chegou a comprovar. Aqui vão dois exemplos, tirados, não das lendas populares, mas da história eclesiástica.
 
-Santo Afonso de Liguori foi canonizado antes do tempo prescrito, por se haver mostrado simultaneamente em dois sítios diversos, o que passou por milagre. Santo Antônio de Pádua estava pregando na Itália (vide Nota Especial à página 162), quando seu pai, em Lisboa, ia ser supliciado, sob a acusação de haver cometido um assassínio. No momento da execução, Santo Antônio aparece e demonstra a Inocência do acusado. Comprovou-se que, naquele Instante, Santo Antônio pregava na Itália, na cidade de Pádua.
-
-__________
-
-NOTA ESPECIAL da Editora (FEB) à 59ª edição, em 1991. O fato histórico está correto no parágrafo inicial da página n. 157 das edições febianas de O Livro dos Médiuns. No entanto, no original francês, foi ele narrado por Kardec sob a versão seguinte: "Santo Antônio de Pádua achava-se na Espanha e, no instante em que predicava, seu pai, que estava em Pádua, era levado ao suplício sob a acusação de homicídio. Nesse momento, Santo Antônio aparece, demonstra a inocência de seu pai e revela o verdadeiro criminoso, mais tarde punido. Comprovou-se que nesse momento Santo Antônio não havia deixado a Espanha.
-
-Kardec louvou-se em compêndio de autor que evidentemente se equivocou, como a outros escritores, relativamente a esse fato, sucedeu à sua época. (O livro Antônio de Pádua - Sua Vida de Milagres e Prodígios, de Almerindo Martins de Castro, 7ª edição, FEB, 1987, esclarece devidamente o fenômeno referido no texto kardequiano.)
-
-__________
+Santo Afonso de Liguori foi canonizado antes do tempo prescrito, por se haver mostrado simultaneamente em dois sítios diversos, o que passou por milagre. Santo Antônio de Pádua estava pregando na Itália, quando seu pai, em Lisboa, ia ser supliciado, sob a acusação de haver cometido um assassínio. No momento da execução, Santo Antônio aparece e demonstra a Inocência do acusado. Comprovou-se que, naquele Instante, Santo Antônio pregava na Itália, na cidade de Pádua.
 
 Por nós evocado e interrogado, acerca do fato acima, Santo Afonso respondeu do seguinte modo:
 
@@ -1473,13 +1459,7 @@ Para alcançá-lo, preciso é que o indivíduo passe do estado de médium natura
 
 A moralização de um Espírito, pelos conselhos de uma terceira pessoa influente e experiente, não estando o médium em estado de o fazer, constitui freqüentemente meio muito eficaz. Mais tarde voltaremos a tratar dele.
 
-163. Nesta categoria parece, à primeira vista, se deviam incluir as pessoas dotadas de certa dose de eletricidade natural, verdadeiros torpedos (*) humanos, a produzirem, por simples contacto, todos os efeitos de atração e repulsão. Errado, porém, fora considerá-las médiuns, porquanto a vera mediunidade supõe a intervenção direta de um Espírito. Ora, no caso de que falamos, concludentes experiências hão provado que a eletricidade é o agente único desses fenômenos. Esta estranha faculdade, que quase se poderia considerar uma enfermidade, pode às vezes estar aliada à mediunidade, como é fácil de verificar-se na história do Espírito batedor de Bergzabern. Porém, as mais das vezes, de todo independe de qualquer faculdade mediúnica. Conforme já dissemos, a única prova da intervenção dos Espíritos é o caráter inteligente das manifestações. Desde que este caráter não exista, fundamento há para serem atribuídas a causas puramente físicas. A questão é saber se as pessoas elétricas estarão ou não mais aptas, do que quaisquer outras, a tornar-se médiuns de efeitos físicos. Cremos que sim, mas só a experiência poderia demonstrá-lo
-
-__________
-
-(*) Nota da Editora (FEB)- No original francês está no grifo. "Torpilles humaines”. Torpille é um peixe semelhante à raia, ou arraia, que tem órgãos capazes de emitir descargas elétricas. É o peixe-torpedo, à seme1hança das denominações que damos, de "enguia-elétrica" ou"peixe-elétrico", ao peixe poraquê amazônico.
-
-__________
+163. Nesta categoria parece, à primeira vista, se deviam incluir as pessoas dotadas de certa dose de eletricidade natural, verdadeiros torpedos humanos, a produzirem, por simples contacto, todos os efeitos de atração e repulsão. Errado, porém, fora considerá-las médiuns, porquanto a vera mediunidade supõe a intervenção direta de um Espírito. Ora, no caso de que falamos, concludentes experiências hão provado que a eletricidade é o agente único desses fenômenos. Esta estranha faculdade, que quase se poderia considerar uma enfermidade, pode às vezes estar aliada à mediunidade, como é fácil de verificar-se na história do Espírito batedor de Bergzabern. Porém, as mais das vezes, de todo independe de qualquer faculdade mediúnica. Conforme já dissemos, a única prova da intervenção dos Espíritos é o caráter inteligente das manifestações. Desde que este caráter não exista, fundamento há para serem atribuídas a causas puramente físicas. A questão é saber se as pessoas elétricas estarão ou não mais aptas, do que quaisquer outras, a tornar-se médiuns de efeitos físicos. Cremos que sim, mas só a experiência poderia demonstrá-lo
 
 # 2 - Médiuns sensitivos, ou impressionáveis
 
