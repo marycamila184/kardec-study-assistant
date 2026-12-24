@@ -39,11 +39,12 @@ import chromadb
 for c in chromadb.PersistentClient(path='data/embeddings/').list_collections():
     print(c.name, c.count())
 "
-# Esperado: kardec_docs 7348 — e mais nada.
+# Esperado: kardec_docs 7339 — e mais nada.
 # (era 7327 até 2026-07-29, quando `_build_id` passou a incluir `part`: sem ele
 #  os dois "CAPÍTULO I" de Céu e o Inferno colidiam e 20 trechos se sobrescreviam;
 #  e 7347 até 2026-08-02, quando `_closes_a_sentence` parou de cortar frase em
-#  abreviatura e o item 18 do cap. XIII de A Gênese ganhou um subchunk.)
+#  abreviatura e o item 18 do cap. XIII de A Gênese ganhou um subchunk; e 7348
+#  até 2026-12-24, quando as notas da editora (FEB) saíram do corpus.)
 ```
 
 Se aparecerem `kardec_docs_e5` ou `kardec_docs_gemini_*`, são lixo de avaliação
@@ -103,7 +104,7 @@ gcloud run deploy kardec-api \
   --max-instances 3 \
   --concurrency 20 \
   --timeout 120 \
-  --set-env-vars 'LLM_PROVIDER=together,EMBEDDING_PROVIDER=openrouter' \
+  --set-env-vars 'LLM_PROVIDER=openrouter,EMBEDDING_PROVIDER=openrouter,CHAT_MODEL=meta-llama/llama-3.3-70b-instruct,CONDENSER_MODEL=meta-llama/llama-3.3-70b-instruct' \
   --set-secrets 'TOGETHER_API_KEY=together-api-key:latest,OPENROUTER_API_KEY=openrouter-api-key:latest'
 ```
 
@@ -414,7 +415,7 @@ gcloud run jobs create kardec-push \
   --args=-m,src.push.dispatch \
   --max-retries 0 \
   --set-secrets 'VAPID_PRIVATE_KEY=vapid-private-key:latest,TOGETHER_API_KEY=together-api-key:latest,OPENROUTER_API_KEY=openrouter-api-key:latest' \
-  --set-env-vars '^@^VAPID_PUBLIC_KEY=A_CHAVE_PUBLICA@LLM_PROVIDER=together@EMBEDDING_PROVIDER=openrouter@CHAT_MODEL=meta-llama/Llama-3.3-70B-Instruct-Turbo@CONDENSER_MODEL=meta-llama/Llama-3.3-70B-Instruct-Turbo'
+  --set-env-vars '^@^VAPID_PUBLIC_KEY=A_CHAVE_PUBLICA@LLM_PROVIDER=openrouter@EMBEDDING_PROVIDER=openrouter@CHAT_MODEL=meta-llama/llama-3.3-70b-instruct@CONDENSER_MODEL=meta-llama/llama-3.3-70b-instruct'
 
 # Sem esta permissão o Scheduler recebe 403 a cada hora, em silêncio, e
 # nenhum lembrete chega — com todo o resto aparentemente configurado.

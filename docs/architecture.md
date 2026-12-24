@@ -495,10 +495,17 @@ The Sobre page is still a **directory index** at the served path — `dist/sobre
 ### Results, 2026-07-25 — riv-ai-v2 declined
 
 **No mode runs on riv-ai-v2.** Every agent is on
-`meta-llama/Llama-3.3-70B-Instruct-Turbo` (Together). Write the id in full: the
-`-Turbo` suffix is the difference between a model this account can call and one
-it cannot, and the short forms that circulate for this model belong to other
-providers' naming.
+Llama 3.3 70B: `meta-llama/llama-3.3-70b-instruct` through OpenRouter since
+2026-12-24. Until then it was `meta-llama/Llama-3.3-70B-Instruct-Turbo` on
+Together, which retired it from serverless on 2026-10-22 (every call returns
+404). Write the id in full: each provider names this model differently.
+
+Together's current models were measured as replacements on 2026-12-24, over the
+26 cases of `compare_generators` at temperature 0. GLM-5.3 returned an empty
+answer on 19 of 19 generated turns and MiniMax-M3.1-Flash on 15 of 19: both
+spend `max_tokens` on hidden reasoning. Llama through OpenRouter had no failure
+and no truncation. A reasoning model would need larger budgets everywhere,
+including the 30 tokens of `sensitivity.py`.
 
 This section is the durable record. A longer one — cost tables, serving options,
 the original bet — lives in `docs/superpowers/specs/2026-07-24-riv-ai-prose-generator-design.md`,
